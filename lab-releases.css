@@ -1,0 +1,18 @@
+/* Kripke Lab: contact and project releases / Dec 2026 */
+.nav a[href="order.html"]{background:#17665e;border:1px solid #53d9be;color:#ecfff8!important;font-weight:800}
+.nav a[href="order.html"]:hover{background:#277b72}
+.status-note{display:inline-flex;align-items:center;gap:6px;border:1px solid #7be8bd90;border-radius:20px;padding:4px 11px;background:#0c382f;color:#c5ffe8;font-weight:780;font-size:.81rem}
+.status-note.planned{background:#47311f;border-color:#e5b87899;color:#ffe6b4}
+.release-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
+.release-cards .card{min-width:0;display:flex;flex-direction:column;overflow:hidden}
+.release-cards .visual{height:auto;aspect-ratio:16/10;padding:0;background:#14283a;overflow:hidden}
+.release-cards .visual img{width:100%;height:100%;object-fit:cover}
+.release-cards .cardbody{display:flex;flex-direction:column;gap:10px;height:100%}
+.release-cards .cardbody .actions{margin-top:auto}
+.release-card-summary{font-size:.92rem;color:var(--muted)}
+.contact-guide{margin:18px 0;padding:18px 20px;border:1px solid #2e7b6e;background:linear-gradient(120deg,#0d3935,#112638);border-radius:16px}
+.contact-guide p{margin:4px 0 0;color:#d4ede8}
+.order-frame-wrap{border:1px solid #34675e;border-radius:18px;overflow:hidden;background:#0b1525}
+.order-frame-wrap iframe{display:block;width:100%;min-height:1710px;border:0}
+@media(max-width:1000px){.release-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:670px){.release-cards{grid-template-columns:1fr}.order-frame-wrap iframe{min-height:2050px}.contact-guide{padding:14px}}
